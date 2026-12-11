@@ -1,0 +1,37 @@
+
+CUSTOMER SEGMENTATION AND ASSOCIATION MINING DASHBOARD
+
+1. PROJECT OVERVIEW
+This project analyzes retail customer purchase behavior using K-Means clustering and the Apriori algorithm.
+
+2. CUSTOMER SEGMENTATION
+Customers are divided into three segments based on:
+- Age
+- Annual Income
+- Spending Score
+- Purchase Frequency
+
+3. SEGMENT INSIGHTS
+
+Segment 1 – Budget-Conscious Customers
+These customers may respond well to discounts, affordable products and value packs.
+
+Segment 2 – Regular Customers
+These customers can be encouraged through personalized offers, product bundles and loyalty programs.
+
+Segment 3 – High-Spending Customers
+These customers may be interested in premium products, exclusive offers and membership rewards.
+
+4. ASSOCIATION MINING
+The Apriori algorithm identifies products frequently purchased together.
+- Minimum Support: 0.01
+- Minimum Confidence: 0.50
+
+5. BUSINESS RECOMMENDATIONS
+- Create targeted marketing campaigns for each segment.
+- Offer discounts on frequently purchased product combinations.
+- Use product recommendations to increase cross-selling.
+- Introduce loyalty rewards to improve customer retention.
+
+6. CONCLUSION
+The dashboard helps retailers understand customer behavior, identify purchasing patterns and make data-driven marketing decisions.
